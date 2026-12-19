@@ -1,5 +1,5 @@
 {
-  "failures": 0,
+  "failures": 1,
   "status": {
     "buyable": false,
     "buy_button": "missing",
